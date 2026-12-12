@@ -1,0 +1,22 @@
+{
+  "name": "factory-maintenance-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Factory maintenance app: machines, breakdowns, store, tasks, AMC, attendance. Cloudflare Pages + D1 (free).",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "node tests/e2e/run.mjs",
+    "test:e2e-live": "node tests/e2e/live.mjs",
+    "test:sql": "bash tests/sql/run.sh"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "qrcode": "^1.5.4",
+    "jsqr": "^1.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
